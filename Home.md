@@ -9,6 +9,7 @@ The "r2d2hs" robot has 3 parts:
 
 ***
 * 3D printing:
+
 There are a total of xx [TODO] printed parts. 
 
 These parts can be printed at 0.2 mm resolution: 
